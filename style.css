@@ -1,19 +1,16 @@
-/* Відступ через фіксоване меню */
 body {
     padding-top: 56px; 
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Фон головного екрану - зелені відтінки для теми природи */
 .custom-header {
     background: linear-gradient(135deg, #2b580c 0%, #639a67 100%);
 }
 
-/* Стилі для карток (ефект при наведенні) */
 .custom-card {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     border: none;
-    border-top: 4px solid #198754; /* Зелена смужка зверху карток */
+    border-top: 4px solid #198754; 
 }
 
 .custom-card:hover {
@@ -21,13 +18,11 @@ body {
     box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
 }
 
-/* Робимо всі картинки в галереї однакового розміру */
 .gallery-img {
     height: 250px;
-    object-fit: cover; /* Обрізає зайве, зберігаючи пропорції */
+    object-fit: cover; 
 }
 
-/* Плавний перехід при скролі по якірних посиланнях меню */
 html {
     scroll-behavior: smooth;
 }
